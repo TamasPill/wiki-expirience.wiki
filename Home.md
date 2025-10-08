@@ -24,6 +24,18 @@ Számozott:
 1. második
 1. harmadik
 
+Kép asset-ként:
+
 <img width="439" height="311" alt="1" src="https://github.com/user-attachments/assets/2807ac8b-50dc-4f22-96eb-f44c368dd8c0" />
 
+Kép repo-ból:
+
+![Ez egy zöld kép](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/1.png)
+
+Doku asset-ként:
+
 [Teszt dokumentum.pdf](https://github.com/user-attachments/files/22771300/Teszt.dokumentum.pdf)
+
+Doku repo-ból:
+
+[Teszt dokumentum](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/Teszt%20dokumentum.pdf)
