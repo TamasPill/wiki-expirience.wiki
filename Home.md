@@ -37,7 +37,7 @@ Számozott:
 
 Tasklist:
 - [x] befejezett
-- [] befejezetlen
+- [ ] befejezetlen
 
 ![Ez egy lila kép](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/1.png)
 
