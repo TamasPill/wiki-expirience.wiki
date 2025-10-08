@@ -48,3 +48,14 @@ info:
   description: OpenAPI leíró a NAV M2M Adózó adatszolgáltatáshoz.
   version: '1.0'
 ```
+
+# Táblázat
+
+|első|második|harmadik|negyedik|
+|-|-|-|-|
+|a|1|q|9|
+|b|2|w|8|
+|c|3|e|7|
+|d|4|r|6|
+|e|5|t|5|
+|f|6|z|4|
