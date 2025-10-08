@@ -51,7 +51,7 @@ info:
   version: '1.0'
 ```
 <details>
-<táblázat megjelenítése>
+<summary> táblázat megjelenítése </summary>
 
 # Táblázat
 
@@ -64,3 +64,4 @@ info:
 |e|5|t|5|
 |f|6|z|4|
 
+</details>
