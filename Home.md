@@ -9,7 +9,11 @@ Ez egy folyamatdiagram:
 graph TD;
 A-->B;
 B-->C;
-A-->C;
+A-->C
+D-->C
+D-->A
+E-->D
+A-->E;
 ```
 
 Ez **félkövér**. 
