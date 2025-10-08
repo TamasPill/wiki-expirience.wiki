@@ -39,3 +39,5 @@ Doku asset-ként:
 Doku repo-ból:
 
 [Teszt dokumentum](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/Teszt%20dokumentum.pdf)
+
+[Ugrás ide](../Második-oldal)
