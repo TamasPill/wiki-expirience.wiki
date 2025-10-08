@@ -56,7 +56,7 @@ info:
 # Táblázat
 
 |első|második|harmadik|negyedik|
-|-|-|-|-|
+|-   |  -    |       -|-       |
 |a|1|q|9|
 |b|2|w|8|
 |c|3|e|7|
