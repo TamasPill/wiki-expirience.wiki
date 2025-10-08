@@ -5,12 +5,12 @@ Welcome to the wiki-expirience wiki!
 
 Ez egy folyamatdiagram:
 
-``mermaid
+```mermaid
 graph TD;
 A-->B;
 B-->C;
 A-->C;
-``
+```
 
 Ez **félkövér**. 
 
