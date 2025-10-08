@@ -1,4 +1,4 @@
-Welcome to the wiki-expirience wiki!
+![alt](url)Welcome to the wiki-expirience wiki!
 
 # Címsor 1
 ## Címsor 2
@@ -29,13 +29,14 @@ Felsorolás:
 
 
 ***
-
-
+<img width="1152" height="648" alt="Névtelen" src="https://github.com/user-attachments/assets/a153b05e-0746-409f-b988-daa0718041c6" />
 
 Számozott:
 1. első
 1. második
 1. harmadik
+
+
 
 Kép asset-ként:
 
