@@ -23,3 +23,6 @@ Lépései nagyjából a következőképpen nézhetnének ki:
 
 Lorem ipsum dokumentum:
 [Dokumentum megtekintése](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/Lorem%20Ipsum%20sz%C3%B6veg.pdf)
+
+Itt meg egy másik oldal:
+[Második oldal](https://github.com/TamasPill/wiki-expirience/wiki/M%C3%A1sodik-oldal)
