@@ -21,4 +21,4 @@ Lorem ipsum dolor sit amet.
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
 
-![alt](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/N%C3%A9vtelen.png)
+![ez pedig itt az alternatív szöveg](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/N%C3%A9vtelen.png)
