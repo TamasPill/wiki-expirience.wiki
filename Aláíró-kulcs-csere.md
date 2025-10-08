@@ -2,6 +2,8 @@
 
 Az alábbi eljárás teljesen automatikusan végrehajtható, nem szükséges felhasználói tevékenység!  
 
+![Egy szép kép](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/Kubizmus.png)
+
 Több felhasználási módja is lehet: 
 
 A kliens által saját policy-ja miatti, korrumpálódás veszélye vagy egyéb okból szükségesnek minősített kulcscsere lebonyolítása 
