@@ -16,3 +16,6 @@ Lépései nagyjából a következőképpen nézhetnének ki:
 * A NAV generál egy új aláíró kulcsot, és a kapott nyilvános kulccsal titkosítva megküldi a kliensnek (a titkosításra az esetleges man-in-the-middle támadás miatt van szükség, így biztosan end-to-end titkosított forgalom zajlik, ami kivédi az ilyen támadást). 
 * A kliens küld egy nyugtát az új aláíró kulccsal hitelesítve.
 * A nyugta vételekor a NAV "nyugdíjazza" a régi aláíró kulcsot, és aktiválja az újat. 
+
+Lorem ipsum dokumentum:
+[Dokumentum megtekintése](https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/Lorem%20Ipsum%20sz%C3%B6veg.pdf)
