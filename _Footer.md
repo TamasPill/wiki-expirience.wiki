@@ -1,1 +1,0 @@
-Adding here a custom footer
