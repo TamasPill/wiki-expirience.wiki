@@ -26,3 +26,4 @@ Számozott:
 
 <img width="439" height="311" alt="1" src="https://github.com/user-attachments/assets/2807ac8b-50dc-4f22-96eb-f44c368dd8c0" />
 
+[Teszt dokumentum.pdf](https://github.com/user-attachments/files/22771300/Teszt.dokumentum.pdf)
