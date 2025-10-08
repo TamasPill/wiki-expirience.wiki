@@ -3,6 +3,15 @@ Welcome to the wiki-expirience wiki!
 # Címsor 1
 ## Címsor 2
 
+Ez egy folyamatdiagram:
+
+'''mermaid
+graph TD;
+A-->B;
+B-->C;
+A-->C;
+'''
+
 Ez **félkövér**. 
 
 Ez _dőlt betű_. 
