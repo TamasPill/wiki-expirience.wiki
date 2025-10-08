@@ -1,0 +1,16 @@
+**Lehetőséget biztosítani arra, hogy az aláíró kulcs lecserélhető legyen API hívással, új regisztráció nélkül.**
+
+Az alábbi eljárás teljesen automatikusan végrehajtható, nem szükséges felhasználói tevékenység!  
+
+Több felhasználási módja is lehet: 
+
+A kliens által saját policy-ja miatti, korrumpálódás veszélye vagy egyéb okból szükségesnek minősített kulcscsere lebonyolítása 
+Ez lehetne az alapja egy M2M key retention policy kialakításának, 
+Ha később szükségesnek látszik válik az aláíró kulcs hosszának növelése, ott is alkalmazható ez az eljárás. 
+Lépései nagyjából a következőképpen nézhetnének ki:
+
+* A kliens generál (vagy elővesz valahonnan) egy aszimmetrikus kulcspárt.  
+* A nyilvános kulcsot a meglévő aláíró kulccsal hitelesített üzenetben megküldi a NAV-nak. 
+* A NAV generál egy új aláíró kulcsot, és a kapott nyilvános kulccsal titkosítva megküldi a kliensnek (a titkosításra az esetleges man-in-the-middle támadás miatt van szükség, így biztosan end-to-end titkosított forgalom zajlik, ami kivédi az ilyen támadást). 
+* A kliens küld egy nyugtát az új aláíró kulccsal hitelesítve.
+* A nyugta vételekor a NAV "nyugdíjazza" a régi aláíró kulcsot, és aktiválja az újat. 
