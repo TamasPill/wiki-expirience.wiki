@@ -26,3 +26,25 @@ Lorem ipsum dokumentum:
 
 Itt meg egy másik oldal:
 [Második oldal](https://github.com/TamasPill/wiki-expirience/wiki/M%C3%A1sodik-oldal)
+
+## XML kódrészlet:
+
+```xml
+<Chain_elem>
+	<FieldGroup_120544>
+	<!-- true -->
+		<Field_0TXXXXB033A>Igen</Field_0TXXXXB033A>
+	</FieldGroup_120544>
+</Chain_elem>
+```
+
+## Yaml kódrészlet
+
+```yaml
+openapi: 3.0.0
+x-generator-comment: 'Generalt service: NavM2mAdozo'
+info:
+  title: NavM2mAdozo
+  description: OpenAPI leíró a NAV M2M Adózó adatszolgáltatáshoz.
+  version: '1.0'
+```
