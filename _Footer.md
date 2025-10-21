@@ -1,0 +1,1 @@
+<img src="https://nav.gov.hu/assets/site/modules_site/site/images/nav-logo.svg" width="50"> (c) 2025. Nemzeti Adó- és Vámhivatal
