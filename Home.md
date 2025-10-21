@@ -1,6 +1,6 @@
 Welcome to the wiki-expirience wiki!
 
-<img src="https://nav.gov.hu/assets/site/modules_site/site/images/nav-logo.svg" width="200">
+
 
 # Címsor 1
 ## Címsor 2
