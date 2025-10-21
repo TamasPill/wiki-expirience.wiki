@@ -1,5 +1,7 @@
 ![alt](url)Welcome to the wiki-expirience wiki!
 
+![alt](https://nav.gov.hu/assets/site/modules_site/site/images/nav-logo.svg)
+
 # Címsor 1
 ## Címsor 2
 
