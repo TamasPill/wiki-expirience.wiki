@@ -1,1 +1,1 @@
-<img src="https://nav.gov.hu/assets/site/modules_site/site/images/nav-logo.svg" width="50">
+<img src="https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/navlogo_s_transparent.png">
