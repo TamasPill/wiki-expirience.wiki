@@ -1,1 +1,1 @@
-<img src="https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/navlogo_s_transparent.png">
+<img src="https://github.com/TamasPill/wiki-expirience/blob/main/docs/wikicontent/navlogo_xs_transparent.png">
