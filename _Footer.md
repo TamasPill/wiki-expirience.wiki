@@ -1,1 +1,1 @@
-<p align="center"><img src="https://nav.gov.hu/assets/site/modules_site/site/images/navlogo_xs_transparent.png" height="32px"></p>
+<p align="center"><img src="https://picsum.photos/200/300?random=1" height="32px"></p>
