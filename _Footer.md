@@ -1,1 +1,1 @@
-<p align="center"><img src="https://picsum.photos/200/300?random=1" height="32px"></p>
+<p align="center"><img src="https://picsum.photos/200/300?random=2" height="32px"></p>
