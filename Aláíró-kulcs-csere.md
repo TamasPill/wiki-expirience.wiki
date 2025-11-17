@@ -1,4 +1,3 @@
-<p lang="hu">
 # Első szintű címsor
 
 **Lehetőséget biztosítani arra, hogy az aláíró kulcs lecserélhető legyen API hívással, új regisztráció nélkül.**
@@ -66,4 +65,3 @@ info:
 |f|6|z|4|
 
 </details>
-</p>
